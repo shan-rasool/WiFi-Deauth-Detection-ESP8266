@@ -209,7 +209,7 @@ Channel 1 → 2 → 3 → ... → 13 → 1
 # 📸 Hardware Prototype
 
 <p align="center">
-  <img src="screenshots/hardware-prototype.jpg" alt="ESP8266 Hardware Prototype" width="850">
+  <img src="screenshots/hardware-prototype.jpeg" alt="ESP8266 Hardware Prototype" width="850">
 </p>
 
 The prototype uses a NodeMCU ESP8266 connected to an external LED and buzzer on a breadboard.
