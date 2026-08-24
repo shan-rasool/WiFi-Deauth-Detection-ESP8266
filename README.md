@@ -343,20 +343,6 @@ This project was presented at:
 📍 **Faculty of Engineering**
 🏛️ **The Islamia University of Bahawalpur, Pakistan**
 
-<p align="center">
-  <img src="screenshots/cyberguard-expo.png" alt="CyberGuard 2025 Expo" width="850">
-</p>
-
----
-
-# ⚠️ Limitations
-
-* The system detects suspicious frames but does not block attacks
-* Channel hopping may miss very short events
-* ESP8266 has hardware and processing limitations
-* The detector does not identify the physical location of a source
-* The project is intended primarily for educational and basic monitoring purposes
-
 ---
 
 # 🔮 Future Improvements
